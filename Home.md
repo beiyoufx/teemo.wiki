@@ -2,11 +2,9 @@ Teemo是一个Java EE企业级通用开发框架，提供底层抽象和常用�
 
 代码文档：https://beiyoufx.github.io/teemo-api-doc
 
-# 导入项目
-
 项目使用Maven管理，可以直接导入到IntelliJ IDEA或者Eclipse等集成开发工具。
 
-# 完成一个单表数据的增删改查
+# 快速开始
 
 项目中包含基础DAO层和Service层代码，已经基于Hibernate 5.0实现简单增删改查、分页、按字段查询、条件查询、排序、动态插入和动态更新，新添加的Service只需要通过继承BaseService就可以获取这些功能。
 
